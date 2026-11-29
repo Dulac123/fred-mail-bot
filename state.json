@@ -1,16 +1,17 @@
 {
-  "last_uid": 22741,
+  "last_uid": 22743,
   "done": {
-    "2026-11-28 07:00": true
+    "2026-11-28 07:00": true,
+    "2026-11-28 23:00": true
   },
-  "dan": "2026-11-28",
-  "dan_uid": 22725,
+  "dan": "2026-11-29",
+  "dan_uid": 22743,
   "vesti": [
-    "Nvidia Blackwell \u010dipovi prona\u0111eni na lokaciji u Kini povezanoj sa Alis Huang.",
-    "OpenAI podneo protivtu\u017ebu protiv Apple-a zbog kra\u0111e poslovnih tajni.",
-    "Tramp pose\u0107uje polaganje kamena temeljca za proizvo\u0111a\u010da poluprovodnika koji snabdeva Nvidia-u.",
-    "Dr\u017eave tu\u017ee SpaceX kako bi zaustavile Grok u generisanju neprikladnog sadr\u017eaja.",
-    "Vird\u017einija poklonila Beloj ku\u0107i \u0161estu Nacionalnu jelku."
+    "Direktor Nvidije Jensen Huang svedo\u010di\u0107e pred Kongresom zbog afere sa navodnom kineskom \u0161pijunkom.",
+    "Anthropic pori\u010de da je Claude obu\u010den da sabotira rad.",
+    "Tramp ka\u017ee da SEC planira da uvede obaveznu upotrebu termina \u201esuper inteligencija\u201c.",
+    "Jensen Huang se suo\u010dava sa Kongresom nakon \u0161to je Nvidia dala 25 miliona dolara za Trampovu balsku dvoranu.",
+    "Internet se podelio oko komentara kanala Weather Channel o Beloj ku\u0107i i zahteva za ostavkom."
   ],
   "tg_offset": 25096503
 }
