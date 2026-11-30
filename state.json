@@ -1,16 +1,17 @@
 {
-  "last_uid": 22757,
+  "last_uid": 22759,
   "done": {
-    "2026-11-29 07:00": true
+    "2026-11-29 07:00": true,
+    "2026-11-29 23:00": true
   },
-  "dan": "2026-11-29",
-  "dan_uid": 22743,
+  "dan": "2026-11-30",
+  "dan_uid": 22759,
   "vesti": [
-    "Direktor Nvidije Jensen Huang svedo\u010di\u0107e pred Kongresom zbog afere sa navodnom kineskom \u0161pijunkom.",
-    "Anthropic pori\u010de da je Claude obu\u010den da sabotira rad.",
-    "Tramp ka\u017ee da SEC planira da uvede obaveznu upotrebu termina \u201esuper inteligencija\u201c.",
-    "Jensen Huang se suo\u010dava sa Kongresom nakon \u0161to je Nvidia dala 25 miliona dolara za Trampovu balsku dvoranu.",
-    "Internet se podelio oko komentara kanala Weather Channel o Beloj ku\u0107i i zahteva za ostavkom."
+    "Softver je mrtav, na samrti ili pod opomenom.",
+    "Ba\u0161 mrzim Snap pakete.",
+    "Za\u0161to ne mogu da vam prodam imejl sandu\u010de za jedan evro.",
+    "\u010cetiri savezna slu\u010daja prate 974 miliona dolara u Nvidia \u010dipovima i serverima do Kine.",
+    "Skoro dve milijarde kredencijala izlo\u017eeno u javno dostupnoj bazi podataka."
   ],
   "tg_offset": 25096503
 }
