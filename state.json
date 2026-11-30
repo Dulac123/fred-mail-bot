@@ -1,16 +1,17 @@
 {
-  "last_uid": 22795,
+  "last_uid": 22802,
   "done": {
-    "2026-11-30 07:00": true
+    "2026-11-30 07:00": true,
+    "2026-11-30 23:00": true
   },
-  "dan": "2026-11-30",
-  "dan_uid": 22759,
+  "dan": "2026-12-01",
+  "dan_uid": 22802,
   "vesti": [
-    "Softver je mrtav, na samrti ili pod opomenom.",
-    "Ba\u0161 mrzim Snap pakete.",
-    "Za\u0161to ne mogu da vam prodam imejl sandu\u010de za jedan evro.",
-    "\u010cetiri savezna slu\u010daja prate 974 miliona dolara u Nvidia \u010dipovima i serverima do Kine.",
-    "Skoro dve milijarde kredencijala izlo\u017eeno u javno dostupnoj bazi podataka."
+    "Na letovima British Airways-a danas nema interneta jer im je SSL sertifikat istekao pre \u010detiri dana.",
+    "5090 ima vi\u0161e tranzistora nego \u0161to ih je postojalo na planeti 1972. godine.",
+    "Veze porodice Tramp sa kompanijom Nvidia izazivaju pitanja i kritike.",
+    "Anthropic je prona\u0161ao teoretski na\u010din da razbije naprednu enkripciju.",
+    "Anthropic pauzira objavljivanje naprednih AI modela radi pobolj\u0161anja bezbednosti."
   ],
   "tg_offset": 25096503
 }
