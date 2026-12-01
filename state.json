@@ -1,16 +1,17 @@
 {
-  "last_uid": 22833,
+  "last_uid": 22840,
   "done": {
-    "2026-12-01 07:00": true
+    "2026-12-01 07:00": true,
+    "2026-12-01 23:00": true
   },
   "dan": "2026-12-01",
   "dan_uid": 22802,
   "vesti": [
-    "Na letovima British Airways-a danas nema interneta jer im je SSL sertifikat istekao pre \u010detiri dana.",
-    "5090 ima vi\u0161e tranzistora nego \u0161to ih je postojalo na planeti 1972. godine.",
-    "Veze porodice Tramp sa kompanijom Nvidia izazivaju pitanja i kritike.",
-    "Anthropic je prona\u0161ao teoretski na\u010din da razbije naprednu enkripciju.",
-    "Anthropic pauzira objavljivanje naprednih AI modela radi pobolj\u0161anja bezbednosti."
+    "OpenAI i AWS pro\u0161iruju partnerstvo na re:Invent konferenciji.",
+    "Porodi\u010dne veze Donalda Trampa sa kompanijom Nvidia izazivaju pitanja i kritike.",
+    "Odbrojavanje do inicijalne javne ponude OpenAI-a je po\u010delo.",
+    "OpenAI o\u010dekuje da \u0107e potro\u0161nja gotovine porasti na 45 milijardi dolara ove godine.",
+    "Izvori navode da Njiksi ne\u0107e posetiti Belu ku\u0107u i Donalda Trampa u decembru."
   ],
   "tg_offset": 25096506
 }
