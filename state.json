@@ -1,16 +1,17 @@
 {
-  "last_uid": 22866,
+  "last_uid": 22868,
   "done": {
-    "2026-12-02 07:00": true
+    "2026-12-02 07:00": true,
+    "2026-12-02 23:00": true
   },
-  "dan": "2026-12-02",
-  "dan_uid": 22840,
+  "dan": "2026-12-03",
+  "dan_uid": 22868,
   "vesti": [
-    "OpenAI i AWS pro\u0161iruju partnerstvo na re:Invent konferenciji.",
-    "Porodi\u010dne veze Donalda Trampa sa kompanijom Nvidia izazivaju pitanja i kritike.",
-    "Odbrojavanje do inicijalne javne ponude OpenAI-a je po\u010delo.",
-    "OpenAI o\u010dekuje da \u0107e potro\u0161nja gotovine porasti na 45 milijardi dolara ove godine.",
-    "Izvori navode da Njiksi ne\u0107e posetiti Belu ku\u0107u i Donalda Trampa u decembru."
+    "OpenAI uvodi ta\u010dke ve\u0107em broju korisnika ChatGPT-a.",
+    "Bogatstvo D\u017eensena Huanga opalo nakon pada vrednosti akcija kompanije Nvidia.",
+    "Berni Sanders proglasio ve\u0161ta\u010dku inteligenciju nacionalnom opasno\u0161\u0107u u Senatu.",
+    "Tramp potpisuje zakon o energetskim dozvolama u \u010detvrtak.",
+    "Melanija Tramp otkrila bo\u017ei\u0107nu dekoraciju u Beloj ku\u0107i."
   ],
   "tg_offset": 25096506
 }
