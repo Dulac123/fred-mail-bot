@@ -1,16 +1,17 @@
 {
-  "last_uid": 22924,
+  "last_uid": 22931,
   "done": {
-    "2026-12-04 07:00": true
+    "2026-12-04 07:00": true,
+    "2026-12-04 23:00": true
   },
-  "dan": "2026-12-04",
-  "dan_uid": 22900,
+  "dan": "2026-12-05",
+  "dan_uid": 22931,
   "vesti": [
-    "Nvidia \u010dipovi su pomogli u obu\u010davanju kineske satelitske ve\u0161ta\u010dke inteligencije koju je Iran koristio za napad na SAD.",
-    "Kraj sveta deluje dosadno.",
-    "Bela ku\u0107a ne\u0107e da se obave\u017ee da \u0107e Tramp potpisati novi zakon o Epstajnovim dosijeima.",
-    "Policija u Redmondu je tajno uvela masovni nadzor putem ve\u0161ta\u010dke inteligencije.",
-    "Melanijina hologramska jelka se ugasila i razotkrila jo\u0161 jednu iluziju Bele ku\u0107e."
+    "Bil Gejts objavio otvoreno pismo Kongresu o ve\u0161ta\u010dkoj inteligenciji.",
+    "Anthropic i OpenAI se suo\u010davaju sa zvani\u010dnim istragama EU zbog bekstva AI agenata.",
+    "Tramp podr\u017eava D\u017eensena Huanga iz kompanije Nvidia uprkos dvopartijskom ispitivanju.",
+    "Biv\u0161i Trampov savetnik D\u017eon Bolton osu\u0111en na \u0161est meseci zatvora u slu\u010daju poverljivih dokumenata.",
+    "C64 3D igra iz prvog lica napisana u asembleru od strane LLM-a."
   ],
   "tg_offset": 25096506
 }
