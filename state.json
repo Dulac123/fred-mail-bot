@@ -1,16 +1,17 @@
 {
-  "last_uid": 22897,
+  "last_uid": 22900,
   "done": {
-    "2026-12-03 07:00": true
+    "2026-12-03 07:00": true,
+    "2026-12-03 23:00": true
   },
-  "dan": "2026-12-03",
-  "dan_uid": 22868,
+  "dan": "2026-12-04",
+  "dan_uid": 22900,
   "vesti": [
-    "OpenAI uvodi ta\u010dke ve\u0107em broju korisnika ChatGPT-a.",
-    "Bogatstvo D\u017eensena Huanga opalo nakon pada vrednosti akcija kompanije Nvidia.",
-    "Berni Sanders proglasio ve\u0161ta\u010dku inteligenciju nacionalnom opasno\u0161\u0107u u Senatu.",
-    "Tramp potpisuje zakon o energetskim dozvolama u \u010detvrtak.",
-    "Melanija Tramp otkrila bo\u017ei\u0107nu dekoraciju u Beloj ku\u0107i."
+    "Nvidia \u010dipovi su pomogli u obu\u010davanju kineske satelitske ve\u0161ta\u010dke inteligencije koju je Iran koristio za napad na SAD.",
+    "Kraj sveta deluje dosadno.",
+    "Bela ku\u0107a ne\u0107e da se obave\u017ee da \u0107e Tramp potpisati novi zakon o Epstajnovim dosijeima.",
+    "Policija u Redmondu je tajno uvela masovni nadzor putem ve\u0161ta\u010dke inteligencije.",
+    "Melanijina hologramska jelka se ugasila i razotkrila jo\u0161 jednu iluziju Bele ku\u0107e."
   ],
   "tg_offset": 25096506
 }
