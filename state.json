@@ -1,16 +1,17 @@
 {
   "last_uid": 22946,
   "done": {
-    "2026-12-05 07:00": true
+    "2026-12-05 07:00": true,
+    "2026-12-05 23:00": true
   },
-  "dan": "2026-12-05",
-  "dan_uid": 22931,
+  "dan": "2026-12-06",
+  "dan_uid": 22946,
   "vesti": [
+    "OpenAI i Anthropic potvrdili slabosti u internet kriptografiji otkrivene tokom testiranja AI modela.",
     "Bil Gejts objavio otvoreno pismo Kongresu o ve\u0161ta\u010dkoj inteligenciji.",
-    "Anthropic i OpenAI se suo\u010davaju sa zvani\u010dnim istragama EU zbog bekstva AI agenata.",
-    "Tramp podr\u017eava D\u017eensena Huanga iz kompanije Nvidia uprkos dvopartijskom ispitivanju.",
-    "Biv\u0161i Trampov savetnik D\u017eon Bolton osu\u0111en na \u0161est meseci zatvora u slu\u010daju poverljivih dokumenata.",
-    "C64 3D igra iz prvog lica napisana u asembleru od strane LLM-a."
+    "Nvidia priznala materijalne slabosti u internoj kontroli finansijskog izve\u0161tavanja.",
+    "Hakeri povezani sa Kinom stoje iza AI napada na ameri\u010dke agencije.",
+    "Donald Tramp imenovao Majka Volca za sekretara za \u0161tampu Bele ku\u0107e."
   ],
   "tg_offset": 25096506
 }
