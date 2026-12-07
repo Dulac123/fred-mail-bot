@@ -1,16 +1,17 @@
 {
-  "last_uid": 22956,
+  "last_uid": 22957,
   "done": {
-    "2026-12-06 07:00": true
+    "2026-12-06 07:00": true,
+    "2026-12-06 23:00": true
   },
-  "dan": "2026-12-06",
-  "dan_uid": 22946,
+  "dan": "2026-12-07",
+  "dan_uid": 22957,
   "vesti": [
-    "OpenAI i Anthropic potvrdili slabosti u internet kriptografiji otkrivene tokom testiranja AI modela.",
-    "Bil Gejts objavio otvoreno pismo Kongresu o ve\u0161ta\u010dkoj inteligenciji.",
-    "Nvidia priznala materijalne slabosti u internoj kontroli finansijskog izve\u0161tavanja.",
-    "Hakeri povezani sa Kinom stoje iza AI napada na ameri\u010dke agencije.",
-    "Donald Tramp imenovao Majka Volca za sekretara za \u0161tampu Bele ku\u0107e."
+    "Bela ku\u0107a ka\u017ee da 27 guvernera nije otvorilo Trampove ra\u010dune za decu u hraniteljstvu, rizikuju\u0107i akcije SpaceX-a.",
+    "Robotski pas dizajniran da pla\u0161i medvede u Japanu.",
+    "Republikanci su besni jer Tramp \u017eeli da spre\u010di zabranu konoplje.",
+    "Bo\u017ei\u0107ne jelke u Beloj ku\u0107i cvetaju uz floru i tehnologiju.",
+    "Lutnik se toliko me\u0161ao u istrage Nvidije da su njegovi zamenici oti\u0161li u FBI."
   ],
   "tg_offset": 25096506
 }
