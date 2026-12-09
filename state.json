@@ -1,16 +1,17 @@
 {
-  "last_uid": 23034,
+  "last_uid": 23039,
   "done": {
-    "2026-12-09 07:00": true
+    "2026-12-09 07:00": true,
+    "2026-12-09 23:00": true
   },
-  "dan": "2026-12-09",
-  "dan_uid": 23010,
+  "dan": "2026-12-10",
+  "dan_uid": 23039,
   "vesti": [
-    "Kineski direktor optu\u017een za krijum\u010darenje Nvidia \u010dipova u Kinu.",
-    "Microsoft tvrdi da ve\u0161ta\u010dki jezik \u201eNeuralese\u201c postaje sve ve\u0107a pretnja.",
-    "Tramp brani kompaniju Nvidia dok akcije poku\u0161avaju da se oporave.",
-    "Direktor komunikacija Bele ku\u0107e Stiven \u010cang napu\u0161ta funkciju.",
-    "Prazan ram za sliku iz 2029. godine unosi duh emisije \u201e\u0160egrt\u201c u Belu ku\u0107u."
+    "Koliko vode i struje tro\u0161i AI?",
+    "Elizabet Voren ozna\u010dila AI kompanije kao slede\u0107u metu.",
+    "Nvidia je dala prednost rastu u odnosu na upravljanje.",
+    "Trampov direktor komunikacija napu\u0161ta Belu ku\u0107u u novoj godini.",
+    "Marko Rubio ostavlja otvorena vrata za kandidaturu za Belu ku\u0107u."
   ],
   "tg_offset": 25096510
 }
