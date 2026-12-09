@@ -1,16 +1,17 @@
 {
-  "last_uid": 23007,
+  "last_uid": 23010,
   "done": {
-    "2026-12-08 07:00": true
+    "2026-12-08 07:00": true,
+    "2026-12-08 23:00": true
   },
-  "dan": "2026-12-08",
-  "dan_uid": 22972,
+  "dan": "2026-12-09",
+  "dan_uid": 23010,
   "vesti": [
-    "Bela ku\u0107a ka\u017ee da 27 guvernera nije otvorilo Trampove ra\u010dune za decu u hraniteljstvu, rizikuju\u0107i akcije SpaceX-a.",
-    "Robotski pas dizajniran da pla\u0161i medvede u Japanu.",
-    "Republikanci su besni jer Tramp \u017eeli da spre\u010di zabranu konoplje.",
-    "Bo\u017ei\u0107ne jelke u Beloj ku\u0107i cvetaju uz floru i tehnologiju.",
-    "Lutnik se toliko me\u0161ao u istrage Nvidije da su njegovi zamenici oti\u0161li u FBI."
+    "Kineski direktor optu\u017een za krijum\u010darenje Nvidia \u010dipova u Kinu.",
+    "Microsoft tvrdi da ve\u0161ta\u010dki jezik \u201eNeuralese\u201c postaje sve ve\u0107a pretnja.",
+    "Tramp brani kompaniju Nvidia dok akcije poku\u0161avaju da se oporave.",
+    "Direktor komunikacija Bele ku\u0107e Stiven \u010cang napu\u0161ta funkciju.",
+    "Prazan ram za sliku iz 2029. godine unosi duh emisije \u201e\u0160egrt\u201c u Belu ku\u0107u."
   ],
   "tg_offset": 25096509
 }
