@@ -1,16 +1,17 @@
 {
   "last_uid": 23067,
   "done": {
-    "2026-12-10 07:00": true
+    "2026-12-10 07:00": true,
+    "2026-12-10 23:00": true
   },
-  "dan": "2026-12-10",
-  "dan_uid": 23039,
+  "dan": "2026-12-11",
+  "dan_uid": 23067,
   "vesti": [
-    "Koliko vode i struje tro\u0161i AI?",
-    "Elizabet Voren ozna\u010dila AI kompanije kao slede\u0107u metu.",
-    "Nvidia je dala prednost rastu u odnosu na upravljanje.",
-    "Trampov direktor komunikacija napu\u0161ta Belu ku\u0107u u novoj godini.",
-    "Marko Rubio ostavlja otvorena vrata za kandidaturu za Belu ku\u0107u."
+    "Nvidia je smanjila platu direktoru na jedan dolar usled pravnih problema.",
+    "Nema\u010dki restoran nudi potpuno baka-iskustvo.",
+    "Tramp je naredio advokatima Bele ku\u0107e da ispitaju industriju pomilovanja.",
+    "Netanjahu je smenjen sa vlasti.",
+    "Najgore. Iznajmljivanje. Automobila. Ikada."
   ],
   "tg_offset": 25096512
 }
