@@ -1,16 +1,17 @@
 {
-  "last_uid": 23094,
+  "last_uid": 23096,
   "done": {
-    "2026-12-11 07:00": true
+    "2026-12-11 07:00": true,
+    "2026-12-11 23:00": true
   },
-  "dan": "2026-12-11",
-  "dan_uid": 23067,
+  "dan": "2026-12-12",
+  "dan_uid": 23096,
   "vesti": [
-    "Nvidia je smanjila platu direktoru na jedan dolar usled pravnih problema.",
-    "Nema\u010dki restoran nudi potpuno baka-iskustvo.",
-    "Tramp je naredio advokatima Bele ku\u0107e da ispitaju industriju pomilovanja.",
-    "Netanjahu je smenjen sa vlasti.",
-    "Najgore. Iznajmljivanje. Automobila. Ikada."
+    "Kejtlan Kolins ka\u017ee da Trampova Bela ku\u0107a nije stalno \u201ezapaljivo sranje\u201c.",
+    "Lisa Kuk iz Federalnih rezervi ka\u017ee da je saslu\u0161anje u Beloj ku\u0107i \u201ezaseda\u201c na koju ne\u0107e do\u0107i.",
+    "GPT-6.3 Astra.",
+    "Jank se preimenuje u ClojureNative.",
+    "Lean je kul, ali da li ste \u010duli za Dafny?"
   ],
   "tg_offset": 25096514
 }
