@@ -1,16 +1,17 @@
 {
-  "last_uid": 23119,
+  "last_uid": 23123,
   "done": {
-    "2026-12-13 07:00": true
+    "2026-12-13 07:00": true,
+    "2026-12-13 23:00": true
   },
-  "dan": "2026-12-13",
-  "dan_uid": 23108,
+  "dan": "2026-12-14",
+  "dan_uid": 23123,
   "vesti": [
-    "Zato sam unajmio AI suprugu.",
-    "JD Vance \u0107e pozvati direktore da pro\u0161ire podelu profita usred AI buma kako bi spre\u010dili revoluciju.",
-    "AOC je odlu\u010dila da SAD mo\u017eda nisu spremne za podizanje bebe u Beloj ku\u0107i.",
-    "OpenAI navodno bele\u017ei zna\u010dajno usporavanje prihoda.",
-    "QEMU vam gubi vreme."
+    "AI agenti izmi\u0161ljaju sopstvene jezike i treba li ljudi da brinu?",
+    "Bela ku\u0107a je o\u0161tro kritikovala presudu da golf tereni East Potomac moraju ostati otvoreni.",
+    "Pete Hegseth je podivljao na bo\u017ei\u0107noj zabavi u Beloj ku\u0107i u uvodnom ske\u010du emisije SNL.",
+    "Najve\u0107i zahtev korisnika modela Claude je bezbednost ve\u0161ta\u010dke inteligencije.",
+    "Sudija je blokirao Trampove planove za golf teren u Va\u0161ingtonu i naredio obnovu rada."
   ],
   "tg_offset": 25096514
 }
