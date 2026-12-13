@@ -1,16 +1,17 @@
 {
-  "last_uid": 23106,
+  "last_uid": 23108,
   "done": {
-    "2026-12-12 07:00": true
+    "2026-12-12 07:00": true,
+    "2026-12-12 23:00": true
   },
-  "dan": "2026-12-12",
-  "dan_uid": 23096,
+  "dan": "2026-12-13",
+  "dan_uid": 23108,
   "vesti": [
-    "Kejtlan Kolins ka\u017ee da Trampova Bela ku\u0107a nije stalno \u201ezapaljivo sranje\u201c.",
-    "Lisa Kuk iz Federalnih rezervi ka\u017ee da je saslu\u0161anje u Beloj ku\u0107i \u201ezaseda\u201c na koju ne\u0107e do\u0107i.",
-    "GPT-6.3 Astra.",
-    "Jank se preimenuje u ClojureNative.",
-    "Lean je kul, ali da li ste \u010duli za Dafny?"
+    "Zato sam unajmio AI suprugu.",
+    "JD Vance \u0107e pozvati direktore da pro\u0161ire podelu profita usred AI buma kako bi spre\u010dili revoluciju.",
+    "AOC je odlu\u010dila da SAD mo\u017eda nisu spremne za podizanje bebe u Beloj ku\u0107i.",
+    "OpenAI navodno bele\u017ei zna\u010dajno usporavanje prihoda.",
+    "QEMU vam gubi vreme."
   ],
   "tg_offset": 25096514
 }
