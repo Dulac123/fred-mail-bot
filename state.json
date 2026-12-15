@@ -1,16 +1,17 @@
 {
   "last_uid": 23153,
   "done": {
-    "2026-12-14 07:00": true
+    "2026-12-14 07:00": true,
+    "2026-12-14 23:00": true
   },
-  "dan": "2026-12-14",
-  "dan_uid": 23123,
+  "dan": "2026-12-15",
+  "dan_uid": 23153,
   "vesti": [
-    "AI agenti izmi\u0161ljaju sopstvene jezike i treba li ljudi da brinu?",
-    "Bela ku\u0107a je o\u0161tro kritikovala presudu da golf tereni East Potomac moraju ostati otvoreni.",
-    "Pete Hegseth je podivljao na bo\u017ei\u0107noj zabavi u Beloj ku\u0107i u uvodnom ske\u010du emisije SNL.",
-    "Najve\u0107i zahtev korisnika modela Claude je bezbednost ve\u0161ta\u010dke inteligencije.",
-    "Sudija je blokirao Trampove planove za golf teren u Va\u0161ingtonu i naredio obnovu rada."
+    "Ameri\u010dke agencije za prostor, energiju i patente pogo\u0111ene novim talasom hakerskih napada ve\u0161ta\u010dke inteligencije",
+    "OpenAI uvodi ve\u0161ta\u010dku inteligenciju koja omogu\u0107ava korisnicima da kontroli\u0161u ra\u010dunar govorenjem",
+    "Ve\u0161ta\u010dka inteligencija otkrila pukotine u bezbednosti interneta",
+    "Bela ku\u0107a odr\u017eala saslu\u0161anje o guvernerki Federalnih rezervi Lisi Kuk dok Tramp poku\u0161ava da je smeni",
+    "Mekbuk mo\u017ee da oseti \u0161ta kucate \u010ditanjem pritisaka na tastere preko ugra\u0111enog senzora pokreta"
   ],
   "tg_offset": 25096514
 }
