@@ -1,16 +1,17 @@
 {
   "last_uid": 23176,
   "done": {
-    "2026-12-15 07:00": true
+    "2026-12-15 07:00": true,
+    "2026-12-15 23:00": true
   },
-  "dan": "2026-12-15",
-  "dan_uid": 23153,
+  "dan": "2026-12-16",
+  "dan_uid": 23176,
   "vesti": [
-    "Ameri\u010dke agencije za prostor, energiju i patente pogo\u0111ene novim talasom hakerskih napada ve\u0161ta\u010dke inteligencije",
-    "OpenAI uvodi ve\u0161ta\u010dku inteligenciju koja omogu\u0107ava korisnicima da kontroli\u0161u ra\u010dunar govorenjem",
-    "Ve\u0161ta\u010dka inteligencija otkrila pukotine u bezbednosti interneta",
-    "Bela ku\u0107a odr\u017eala saslu\u0161anje o guvernerki Federalnih rezervi Lisi Kuk dok Tramp poku\u0161ava da je smeni",
-    "Mekbuk mo\u017ee da oseti \u0161ta kucate \u010ditanjem pritisaka na tastere preko ugra\u0111enog senzora pokreta"
+    "Nvidia akcije pale 3%, izbrisav\u0161i 50% tr\u017ei\u0161ne vrednosti od oktobarskog vrhunca.",
+    "Tramp odbacio globalna pravila o ve\u0161ta\u010dkoj inteligenciji na G20 dok Si i Evropljani tra\u017ee saradnju.",
+    "Po\u010dela je ta\u010dka u kojoj ljudi vi\u0161e ne mogu da dr\u017ee korak sa ve\u0161ta\u010dkom inteligencijom, ka\u017ee Antropik.",
+    "Tramp sebe stavlja u centar G20 u Majamiju.",
+    "CVS-ova obavezna aplikacija za recepte trenira ve\u0161ta\u010dku inteligenciju i prodaje oglase na osnovu va\u0161ih zdravstvenih podataka."
   ],
   "tg_offset": 25096514
 }
