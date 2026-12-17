@@ -1,16 +1,17 @@
 {
-  "last_uid": 23225,
+  "last_uid": 23236,
   "done": {
-    "2026-12-17 07:00": true
+    "2026-12-17 07:00": true,
+    "2026-12-17 23:00": true
   },
   "dan": "2026-12-17",
   "dan_uid": 23205,
   "vesti": [
-    "Google \u0107e platiti milijardu dolara i dozvoliti \u0161kolama da isklju\u010de AI re\u017eim u nagodbi sa FTC-om.",
-    "Ameri\u010dke savezne dr\u017eave tu\u017ee OpenAI, Anthropic i Google da zaustave \u201eultraopasnu\u201c ve\u0161ta\u010dku inteligenciju.",
-    "Direktor kompanije Principal ka\u017ee da ima naznaka da je AI bila uklju\u010dena u sajber napad.",
-    "Autor WIRED-a ka\u017ee da njegovi AI agenti po\u010dinju da predvi\u0111aju njegove potrebe i da ga je strah.",
-    "Demokrate napadaju Trampovu politiku prema Kini dok Kongres razmatra novi pristup Pekingu."
+    "Strah od AI sudnjeg dana postao je mejnstrim 2026. godine.",
+    "AI elita se priprema za ve\u010dni \u017eivot dok va\u0161 otpisuje.",
+    "Kongres je nadglasao Trampov veto na zakon o Epstinovim fajlovima.",
+    "Tramp ne zna kako funkcioni\u0161e poni\u0161tavanje veta.",
+    "1Password je procureo imena, mejlove i delove brojeva kartica."
   ],
   "tg_offset": 25096514
 }
