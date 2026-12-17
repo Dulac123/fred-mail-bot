@@ -1,16 +1,17 @@
 {
-  "last_uid": 23197,
+  "last_uid": 23205,
   "done": {
-    "2026-12-16 07:00": true
+    "2026-12-16 07:00": true,
+    "2026-12-16 23:00": true
   },
-  "dan": "2026-12-16",
-  "dan_uid": 23176,
+  "dan": "2026-12-17",
+  "dan_uid": 23205,
   "vesti": [
-    "Nvidia akcije pale 3%, izbrisav\u0161i 50% tr\u017ei\u0161ne vrednosti od oktobarskog vrhunca.",
-    "Tramp odbacio globalna pravila o ve\u0161ta\u010dkoj inteligenciji na G20 dok Si i Evropljani tra\u017ee saradnju.",
-    "Po\u010dela je ta\u010dka u kojoj ljudi vi\u0161e ne mogu da dr\u017ee korak sa ve\u0161ta\u010dkom inteligencijom, ka\u017ee Antropik.",
-    "Tramp sebe stavlja u centar G20 u Majamiju.",
-    "CVS-ova obavezna aplikacija za recepte trenira ve\u0161ta\u010dku inteligenciju i prodaje oglase na osnovu va\u0161ih zdravstvenih podataka."
+    "Google \u0107e platiti milijardu dolara i dozvoliti \u0161kolama da isklju\u010de AI re\u017eim u nagodbi sa FTC-om.",
+    "Ameri\u010dke savezne dr\u017eave tu\u017ee OpenAI, Anthropic i Google da zaustave \u201eultraopasnu\u201c ve\u0161ta\u010dku inteligenciju.",
+    "Direktor kompanije Principal ka\u017ee da ima naznaka da je AI bila uklju\u010dena u sajber napad.",
+    "Autor WIRED-a ka\u017ee da njegovi AI agenti po\u010dinju da predvi\u0111aju njegove potrebe i da ga je strah.",
+    "Demokrate napadaju Trampovu politiku prema Kini dok Kongres razmatra novi pristup Pekingu."
   ],
   "tg_offset": 25096514
 }
