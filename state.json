@@ -1,16 +1,17 @@
 {
-  "last_uid": 23262,
+  "last_uid": 23264,
   "done": {
-    "2026-12-18 07:00": true
+    "2026-12-18 07:00": true,
+    "2026-12-18 23:00": true
   },
-  "dan": "2026-12-18",
-  "dan_uid": 23236,
+  "dan": "2026-12-19",
+  "dan_uid": 23264,
   "vesti": [
-    "Strah od AI sudnjeg dana postao je mejnstrim 2026. godine.",
-    "AI elita se priprema za ve\u010dni \u017eivot dok va\u0161 otpisuje.",
-    "Kongres je nadglasao Trampov veto na zakon o Epstinovim fajlovima.",
-    "Tramp ne zna kako funkcioni\u0161e poni\u0161tavanje veta.",
-    "1Password je procureo imena, mejlove i delove brojeva kartica."
+    "Vode\u0107i istra\u017eiva\u010d Google-a za ve\u0161ta\u010dku inteligenciju podneo ostavku upozoravaju\u0107i na \u201eAI \u010cernobilj\u201c.",
+    "Veliki ameri\u010dki prodavci povla\u010de igra\u010dke sa AI \u010detbotovima nakon problemati\u010dnih testova potro\u0161a\u010da.",
+    "Upravni odbor kompanije Nvidia rekao je Kongresu da je morao da vrati D\u017eensena Huanga.",
+    "Sta\u017eista Getty Images-a ka\u017ee da njegova fotografija novinara u oku predsednika Trampa nije bila slu\u010dajna.",
+    "Britanska poreska slu\u017eba je hakovana i nikada nije obavestila 8,5 miliona ljudi o kra\u0111i podataka."
   ],
   "tg_offset": 25096514
 }
