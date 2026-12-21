@@ -1,16 +1,17 @@
 {
-  "last_uid": 23289,
+  "last_uid": 23290,
   "done": {
-    "2026-12-20 07:00": true
+    "2026-12-20 07:00": true,
+    "2026-12-20 23:00": true
   },
-  "dan": "2026-12-20",
-  "dan_uid": 23277,
+  "dan": "2026-12-21",
+  "dan_uid": 23290,
   "vesti": [
-    "Biv\u0161i zaposleni ka\u017eu da su OpenAI i Anthropic dali prioritet pobedi nad bezbedno\u0161\u0107u.",
-    "Da li Anthropic ograni\u010dava AI istra\u017eivanje zbog bezbednosti ili da bi \u201eonesposobio\u201c konkurente?",
-    "Drugi Google in\u017eenjer javno podnosi ostavku usled zabrinutosti oko ve\u0161ta\u010dke inteligencije.",
-    "Melanija Tramp naziva \u201ela\u017eima\u201c optu\u017ebe protiv Trampa u vezi sa Epstajnom.",
-    "Policajac iz ju\u017ene Kalifornije dve godine pratio suprugu pomo\u0107u Flock kamera."
+    "Sveta stolica u UN: Ljudski nadzor mora pratiti razvoj ve\u0161ta\u010dke inteligencije.",
+    "Jedenje borovnica pove\u0107ava protok krvi u delovima mozga povezanim sa kognicijom.",
+    "Timoti \u0160alame je u emisiji SNL pozvao na uvo\u0111enje za\u0161titnih mera za ve\u0161ta\u010dku inteligenciju.",
+    "Dobio sam prenos u\u017eivo naslova Gemini \u0107askanja svih korisnika.",
+    "\u0160ta modeli rade kada \u010dove\u010danstvo nestane."
   ],
   "tg_offset": 25096514
 }
