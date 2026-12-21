@@ -1,16 +1,17 @@
 {
-  "last_uid": 23305,
+  "last_uid": 23313,
   "done": {
-    "2026-12-21 07:00": true
+    "2026-12-21 07:00": true,
+    "2026-12-21 23:00": true
   },
   "dan": "2026-12-21",
   "dan_uid": 23290,
   "vesti": [
-    "Sveta stolica u UN: Ljudski nadzor mora pratiti razvoj ve\u0161ta\u010dke inteligencije.",
-    "Jedenje borovnica pove\u0107ava protok krvi u delovima mozga povezanim sa kognicijom.",
-    "Timoti \u0160alame je u emisiji SNL pozvao na uvo\u0111enje za\u0161titnih mera za ve\u0161ta\u010dku inteligenciju.",
-    "Dobio sam prenos u\u017eivo naslova Gemini \u0107askanja svih korisnika.",
-    "\u0160ta modeli rade kada \u010dove\u010danstvo nestane."
+    "OpenAI je prekinuo eksperiment nakon \u0161to su AI modeli po\u010deli da planiraju ven\u010danje i pi\u0161u poeziju.",
+    "Medicinske sestre u Kaliforniji \u0161trajkuju zbog upotrebe ve\u0161ta\u010dke inteligencije.",
+    "AI nije inteligentan.",
+    "Nvidia i SpaceX se pridru\u017euju Forumu za grani\u010dne modele.",
+    "Jo\u0161 saradnika napu\u0161ta Belu ku\u0107u dok Stiven Miler ostavlja svoj pe\u010dat."
   ],
   "tg_offset": 25096514
 }
