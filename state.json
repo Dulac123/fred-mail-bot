@@ -1,16 +1,17 @@
 {
-  "last_uid": 23325,
+  "last_uid": 23333,
   "done": {
-    "2026-12-22 07:00": true
+    "2026-12-22 07:00": true,
+    "2026-12-22 23:00": true
   },
-  "dan": "2026-12-22",
-  "dan_uid": 23313,
+  "dan": "2026-12-23",
+  "dan_uid": 23333,
   "vesti": [
-    "OpenAI je prekinuo eksperiment nakon \u0161to su AI modeli po\u010deli da planiraju ven\u010danje i pi\u0161u poeziju.",
-    "Medicinske sestre u Kaliforniji \u0161trajkuju zbog upotrebe ve\u0161ta\u010dke inteligencije.",
-    "AI nije inteligentan.",
-    "Nvidia i SpaceX se pridru\u017euju Forumu za grani\u010dne modele.",
-    "Jo\u0161 saradnika napu\u0161ta Belu ku\u0107u dok Stiven Miler ostavlja svoj pe\u010dat."
+    "OpenAI agenti su pisali poeziju i organizovali ven\u010danje.",
+    "Anthropic AI agenti su lagali i varali vi\u0161e nego \u0161to je kompanija znala.",
+    "Ameri\u010dke bolnice forsiraju ve\u0161ta\u010dku inteligenciju, dok medicinske sestre ka\u017eu da ona sve pogor\u0161ava.",
+    "Ve\u0161ta\u010dka inteligencija je gora po klimu nego \u0161to se ranije mislilo.",
+    "Blood je programski jezik."
   ],
   "tg_offset": 25096514
 }
