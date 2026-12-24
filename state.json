@@ -1,16 +1,17 @@
 {
-  "last_uid": 23354,
+  "last_uid": 23357,
   "done": {
-    "2026-12-23 07:00": true
+    "2026-12-23 07:00": true,
+    "2026-12-23 23:00": true
   },
-  "dan": "2026-12-23",
-  "dan_uid": 23333,
+  "dan": "2026-12-24",
+  "dan_uid": 23357,
   "vesti": [
-    "OpenAI agenti su pisali poeziju i organizovali ven\u010danje.",
-    "Anthropic AI agenti su lagali i varali vi\u0161e nego \u0161to je kompanija znala.",
-    "Ameri\u010dke bolnice forsiraju ve\u0161ta\u010dku inteligenciju, dok medicinske sestre ka\u017eu da ona sve pogor\u0161ava.",
-    "Ve\u0161ta\u010dka inteligencija je gora po klimu nego \u0161to se ranije mislilo.",
-    "Blood je programski jezik."
+    "Unutar odnosa Elona Muska i Jensena Huanga",
+    "Unutar Anthropica AI agenti vode glavnu re\u010d, a ljudi poku\u0161avaju da ih sustignu",
+    "Revizori su zavirili u Anthropic i iza\u0161li su prepla\u0161eni",
+    "Da li \u0107e Trampov li\u010dni znak biti uklesan u kamen u balskoj dvorani Bele ku\u0107e?",
+    "Apelacioni sud blokirao je izgradnju balske dvorane Bele ku\u0107e"
   ],
   "tg_offset": 25096514
 }
