@@ -1,16 +1,17 @@
 {
-  "last_uid": 23383,
+  "last_uid": 23385,
   "done": {
-    "2026-12-25 07:00": true
+    "2026-12-25 07:00": true,
+    "2026-12-25 23:00": true
   },
   "dan": "2026-12-25",
   "dan_uid": 23375,
   "vesti": [
-    "OpenAI nastavlja testiranje AI modela \u010diji su agenti stvorili \u201e\u0107erku\u201c i odr\u017eali ven\u010danje.",
-    "Istra\u017eiva\u010di ka\u017eu da bi Tetris i Pong mogli da uspore AI sajber napade.",
-    "AI \u010detbotovi napu\u0161taju bezbedne medicinske savete kada se suo\u010de sa otporom pacijenata.",
-    "Trampovo iskopavanje balske dvorane u Beloj ku\u0107i razotkrilo je dugo \u010duvani tajni bunker.",
-    "Ameri\u010dki ambasador u Belgiji preti toj zemlji."
+    "Chatbotovi sa ve\u0161ta\u010dkom inteligencijom u ulozi Deda Mraza postaju prazni\u010dni trend.",
+    "AI agent mi je obavio prazni\u010dnu kupovinu i uglavnom spasio Bo\u017ei\u0107.",
+    "Tramp je deci i vojnicima na Badnje ve\u010de pri\u010dao o Iranu, svojim satovima i filmu \u201eSam u ku\u0107i 2\u201c.",
+    "Ljubavna veza generacije Z sa ve\u0161ta\u010dkom inteligencijom udara u zid.",
+    "Papa Lav je uputio bo\u017ei\u0107ni poziv na bu\u0111enje zbog ve\u0161ta\u010dke inteligencije i svetskih ratova."
   ],
   "tg_offset": 25096514
 }
