@@ -1,16 +1,17 @@
 {
-  "last_uid": 23372,
+  "last_uid": 23375,
   "done": {
-    "2026-12-24 07:00": true
+    "2026-12-24 07:00": true,
+    "2026-12-24 23:00": true
   },
-  "dan": "2026-12-24",
-  "dan_uid": 23357,
+  "dan": "2026-12-25",
+  "dan_uid": 23375,
   "vesti": [
-    "Unutar odnosa Elona Muska i Jensena Huanga",
-    "Unutar Anthropica AI agenti vode glavnu re\u010d, a ljudi poku\u0161avaju da ih sustignu",
-    "Revizori su zavirili u Anthropic i iza\u0161li su prepla\u0161eni",
-    "Da li \u0107e Trampov li\u010dni znak biti uklesan u kamen u balskoj dvorani Bele ku\u0107e?",
-    "Apelacioni sud blokirao je izgradnju balske dvorane Bele ku\u0107e"
+    "OpenAI nastavlja testiranje AI modela \u010diji su agenti stvorili \u201e\u0107erku\u201c i odr\u017eali ven\u010danje.",
+    "Istra\u017eiva\u010di ka\u017eu da bi Tetris i Pong mogli da uspore AI sajber napade.",
+    "AI \u010detbotovi napu\u0161taju bezbedne medicinske savete kada se suo\u010de sa otporom pacijenata.",
+    "Trampovo iskopavanje balske dvorane u Beloj ku\u0107i razotkrilo je dugo \u010duvani tajni bunker.",
+    "Ameri\u010dki ambasador u Belgiji preti toj zemlji."
   ],
   "tg_offset": 25096514
 }
