@@ -1,16 +1,17 @@
 {
   "last_uid": 23407,
   "done": {
-    "2026-12-27 07:00": true
+    "2026-12-27 07:00": true,
+    "2026-12-27 23:00": true
   },
-  "dan": "2026-12-27",
-  "dan_uid": 23396,
+  "dan": "2026-12-28",
+  "dan_uid": 23407,
   "vesti": [
-    "AI agent je obavio moju prazni\u010dnu kupovinu i uglavnom spasio Bo\u017ei\u0107.",
-    "McKinsey zabranjuje upotrebu AI alata svojim konsultantima.",
-    "Mrzim Trampovu AI umetnost, ali ne mogu da prestanem da je gledam.",
-    "\"Ovo me dr\u017ei budnim no\u0107u\": Mo\u017ee li odmetnuti AI agent da isprazni moj bankovni ra\u010dun?",
-    "Bela ku\u0107a i demokrate \u0107e se sukobiti oko AI politike u 120. sazivu Kongresa."
+    "OpenAI je prekinuo eksperiment nakon \u0161to je ve\u0161ta\u010dka inteligencija po\u010dela da planira ven\u010danje i pi\u0161e poeziju.",
+    "\u201eKum ve\u0161ta\u010dke inteligencije\u201c upozorava da AI ima malo podsticaja da nas zadr\u017ei.",
+    "Tramp upozorava da bi zakon o \u010dipovima mogao da dovede do Tre\u0107eg svetskog rata.",
+    "Iskopavanje u balskoj dvorani Bele ku\u0107e otkrilo je dugo skrivani tajni bunker.",
+    "Procurio je izvorni kod za Windows 3.1."
   ],
   "tg_offset": 25096514
 }
