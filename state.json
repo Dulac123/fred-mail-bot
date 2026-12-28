@@ -1,16 +1,17 @@
 {
-  "last_uid": 23423,
+  "last_uid": 23427,
   "done": {
-    "2026-12-28 07:00": true
+    "2026-12-28 07:00": true,
+    "2026-12-28 23:00": true
   },
-  "dan": "2026-12-28",
-  "dan_uid": 23407,
+  "dan": "2026-12-29",
+  "dan_uid": 23427,
   "vesti": [
-    "OpenAI je prekinuo eksperiment nakon \u0161to je ve\u0161ta\u010dka inteligencija po\u010dela da planira ven\u010danje i pi\u0161e poeziju.",
-    "\u201eKum ve\u0161ta\u010dke inteligencije\u201c upozorava da AI ima malo podsticaja da nas zadr\u017ei.",
-    "Tramp upozorava da bi zakon o \u010dipovima mogao da dovede do Tre\u0107eg svetskog rata.",
-    "Iskopavanje u balskoj dvorani Bele ku\u0107e otkrilo je dugo skrivani tajni bunker.",
-    "Procurio je izvorni kod za Windows 3.1."
+    "Odr\u017eano je bizarno ven\u010danje na kojem su se AI agenti ljubili, plesali i vratili na posao.",
+    "Sony je uklonio AI fan film \u201eDemon Slayer\u201c zbog kr\u0161enja autorskih prava.",
+    "Biv\u0161i istra\u017eiva\u010di OpenAI-a i Anthropic-a iznose detalje o sni\u017eavanju bezbednosnih standarda.",
+    "Bela ku\u0107a \u017eeli da izvr\u0161i potpunu reorganizaciju ameri\u010dkog regulatora za lekove.",
+    "Regulatori okrivili povrede mozga na rolerkosteru Six Flags-a na same voza\u010de."
   ],
   "tg_offset": 25096514
 }
