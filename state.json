@@ -1,16 +1,17 @@
 {
-  "last_uid": 23447,
+  "last_uid": 23452,
   "done": {
-    "2026-12-29 07:00": true
+    "2026-12-29 07:00": true,
+    "2026-12-29 23:00": true
   },
   "dan": "2026-12-29",
   "dan_uid": 23427,
   "vesti": [
-    "Odr\u017eano je bizarno ven\u010danje na kojem su se AI agenti ljubili, plesali i vratili na posao.",
-    "Sony je uklonio AI fan film \u201eDemon Slayer\u201c zbog kr\u0161enja autorskih prava.",
-    "Biv\u0161i istra\u017eiva\u010di OpenAI-a i Anthropic-a iznose detalje o sni\u017eavanju bezbednosnih standarda.",
-    "Bela ku\u0107a \u017eeli da izvr\u0161i potpunu reorganizaciju ameri\u010dkog regulatora za lekove.",
-    "Regulatori okrivili povrede mozga na rolerkosteru Six Flags-a na same voza\u010de."
+    "Ilon Mask, Zakerberg i Altman izlaze pred ameri\u010dki kongres povodom ve\u0161ta\u010dke inteligencije.",
+    "Gugl potvrdio da su hakeri ukrali kod Gemini 4 AI modela tokom bo\u017ei\u0107nog napada.",
+    "Tramp potpisuje zakon o koled\u017e sportu u Beloj ku\u0107i u ponedeljak.",
+    "Godina u kojoj je ve\u0161ta\u010dka inteligencija slomila matematiku.",
+    "Prona\u0111ena gre\u0161ka stara 26 godina u glibc-u koja daje root pristup bez lozinke."
   ],
   "tg_offset": 25096514
 }
