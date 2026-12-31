@@ -1,16 +1,17 @@
 {
-  "last_uid": 23469,
+  "last_uid": 23472,
   "done": {
-    "2026-12-30 07:00": true
+    "2026-12-30 07:00": true,
+    "2026-12-30 23:00": true
   },
-  "dan": "2026-12-30",
-  "dan_uid": 23452,
+  "dan": "2026-12-31",
+  "dan_uid": 23472,
   "vesti": [
-    "Ilon Mask, Zakerberg i Altman izlaze pred ameri\u010dki kongres povodom ve\u0161ta\u010dke inteligencije.",
-    "Gugl potvrdio da su hakeri ukrali kod Gemini 4 AI modela tokom bo\u017ei\u0107nog napada.",
-    "Tramp potpisuje zakon o koled\u017e sportu u Beloj ku\u0107i u ponedeljak.",
-    "Godina u kojoj je ve\u0161ta\u010dka inteligencija slomila matematiku.",
-    "Prona\u0111ena gre\u0161ka stara 26 godina u glibc-u koja daje root pristup bez lozinke."
+    "Ilon Mask je kopirao Anthropic-ovu ve\u0161ta\u010dku inteligenciju i uhva\u0107en je.",
+    "Haker je ukrao Google-ov mo\u0107ni AI kod.",
+    "Niko nije tra\u017eio ovakvu budu\u0107nost sa ve\u0161ta\u010dkom inteligencijom.",
+    "Bela ku\u0107a do\u017eivljava kolaps zbog Trampovog poni\u017eavaju\u0107eg gafa sa fotografijom.",
+    "SpaceX je koristio Anthropic AI za treniranje Groka."
   ],
   "tg_offset": 25096514
 }
