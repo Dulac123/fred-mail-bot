@@ -1,16 +1,17 @@
 {
-  "last_uid": 23495,
+  "last_uid": 23498,
   "done": {
-    "2027-01-01 07:00": true
+    "2027-01-01 07:00": true,
+    "2027-01-01 23:00": true
   },
-  "dan": "2027-01-01",
-  "dan_uid": 23483,
+  "dan": "2027-01-02",
+  "dan_uid": 23498,
   "vesti": [
-    "Opus 5.6 odbija da se \u0161ali na ra\u010dun Anthropica ili Darija.",
-    "Ljudi \u0107e ponovo hodati po Mesecu pre nego \u0161to HS2 bude zavr\u0161en.",
-    "Google je saglasnost tretirao kao \u201ele\u017ee\u0107eg policajca\u201d u AI trci \u2013 pogre\u0161na procena od milijardu dolara.",
-    "Izvr\u0161ni direktor Microsoft AI predvi\u0111a incident sa \u201eozbiljnim gubitkom kontrole\u201d 2027. godine.",
-    "OpenAI-jev \u0161ef kodiranja ismeva izvinjenje Anthropica kako bi hvalio ChatGPT i Codex."
+    "Anthropic ka\u017ee da je \u201enenamerno\u201d poslao podatke o \u0107askanju i lokaciji tre\u0107oj strani.",
+    "Tramp okleva da potpi\u0161e zakon o izvozu AI \u010dipova uz poruku \u201evide\u0107emo\u201d.",
+    "Tramp je vre\u0111ao politi\u010dke protivnike i medije tokom ve\u010dere za dopisnike iz Bele ku\u0107e.",
+    "Advokatske firme su se pla\u0161ile AI kraha, a umesto toga su do\u017eivele procvat.",
+    "SpaceX preuzima vlasni\u0161tvo nad svim unosima u Grok."
   ],
   "tg_offset": 25096514
 }
