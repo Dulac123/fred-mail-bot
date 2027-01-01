@@ -1,16 +1,17 @@
 {
-  "last_uid": 23482,
+  "last_uid": 23483,
   "done": {
-    "2026-12-31 07:00": true
+    "2026-12-31 07:00": true,
+    "2026-12-31 23:00": true
   },
-  "dan": "2026-12-31",
-  "dan_uid": 23472,
+  "dan": "2027-01-01",
+  "dan_uid": 23483,
   "vesti": [
-    "Ilon Mask je kopirao Anthropic-ovu ve\u0161ta\u010dku inteligenciju i uhva\u0107en je.",
-    "Haker je ukrao Google-ov mo\u0107ni AI kod.",
-    "Niko nije tra\u017eio ovakvu budu\u0107nost sa ve\u0161ta\u010dkom inteligencijom.",
-    "Bela ku\u0107a do\u017eivljava kolaps zbog Trampovog poni\u017eavaju\u0107eg gafa sa fotografijom.",
-    "SpaceX je koristio Anthropic AI za treniranje Groka."
+    "Opus 5.6 odbija da se \u0161ali na ra\u010dun Anthropica ili Darija.",
+    "Ljudi \u0107e ponovo hodati po Mesecu pre nego \u0161to HS2 bude zavr\u0161en.",
+    "Google je saglasnost tretirao kao \u201ele\u017ee\u0107eg policajca\u201d u AI trci \u2013 pogre\u0161na procena od milijardu dolara.",
+    "Izvr\u0161ni direktor Microsoft AI predvi\u0111a incident sa \u201eozbiljnim gubitkom kontrole\u201d 2027. godine.",
+    "OpenAI-jev \u0161ef kodiranja ismeva izvinjenje Anthropica kako bi hvalio ChatGPT i Codex."
   ],
   "tg_offset": 25096514
 }
